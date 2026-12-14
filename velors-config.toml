@@ -1,0 +1,7 @@
+id="welcome-plugin-idk"
+name="welcome"
+version="0.0.1"
+api="0.1"
+[runtime]
+kind="subprocess"
+entry="asdasdasd.py"
